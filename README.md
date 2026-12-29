@@ -37,6 +37,6 @@ Looking for a **placement year** in software.
 
 ## 💬 Ask me about
 
-Minecraft plugins and mods. I might even make one for you.
+Minecraft plugins, mods or an AI project. I might even make one for you.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b6e75,100:6d5bd0&height=90&section=footer" alt="" width="100%">
