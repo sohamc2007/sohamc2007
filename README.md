@@ -1,11 +1,42 @@
-# 💫 About Me:
-I am currently working on a web service related to Minecraft servers. I have also developed minecraft plugins and mods and have a good profile on modrinth.<br>I can help with projects related to website development, game development or Minecraft mod/plugin.<br>I am currently learning website backends in Node.js and Google Firebase service.<br>You can ask me about Minecraft mods/plugins, maybe I can even make one for you.
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b6e75,100:6d5bd0&height=180&section=header&text=Soham%20Chaudhari&fontColor=ffffff&fontSize=46&fontAlignY=36" alt="Soham Chaudhari" width="100%">
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:darkyoddha@gmail.com) 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=0B9AA3&center=true&vCenter=true&width=520&lines=I+build+desktop+AI+assistants;I+build+Minecraft+plugins+and+mods;I+build+full+stack+web+apps;I+build+developer+tools" alt="I build desktop AI assistants, Minecraft plugins and mods, full stack web apps and developer tools">
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Battle.net](https://img.shields.io/badge/battle.net-%2300AEFF.svg?style=for-the-badge&logo=battle.net&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
+**BSc Maths and Computer Science · University of Greenwich · London**
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Second-year student building tools people actually use.<br>
+Looking for a **placement year** in software.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0b6e75?style=for-the-badge&logo=githubpages&logoColor=white)](https://sohamc2007.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/soham-chaudhari-a60410319/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sohamrudra2007@gmail.com)
+
+</div>
+
+## 🚀 Featured projects
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **[ModSync](https://github.com/sohamc2007/ModSync-Server)**<br>[![Downloads](https://img.shields.io/modrinth/dt/mod-sync?logo=modrinth&label=downloads&color=0b6e75)](https://modrinth.com/mod/mod-sync) | Lets Minecraft server admins control which mods and resource packs players use | Java, Paper, Fabric |
+| **[FarSight](https://github.com/sohamc2007/FarSight)**<br>[Modrinth](https://modrinth.com/project/6R1uzoe4) | Lets players see 64+ chunks away by caching distant chunks on the client | Java, Paper API |
+| **[MineAdz](https://mineadz.com)**<br>private repo | Minecraft server list with coins, ranks and admin portals, built with AI assistance | Next.js, TypeScript, Supabase |
+| **Anamika AI**<br>private repo | Desktop AI assistant for Windows that turns voice commands into actions | Python, Ollama, Gemini |
+| **[Quanta IDE](https://github.com/sohamc2007/Quanta-IDE)**<br>co-built with Akira-official | VS Code extension that syncs a workspace with Google Drive, with remote control from a phone | TypeScript, Node.js, WebSockets |
+
+## 🛠️ Tech stack
+
+**Comfortable**
+
+<img src="https://skillicons.dev/icons?i=java,py" alt="Java, Python">
+
+**Learning**
+
+<img src="https://skillicons.dev/icons?i=ts,js,nodejs,nextjs,supabase,firebase" alt="TypeScript, JavaScript, Node.js, Next.js, Supabase, Firebase">
+
+## 💬 Ask me about
+
+Minecraft plugins and mods. I might even make one for you.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b6e75,100:6d5bd0&height=90&section=footer" alt="" width="100%">
